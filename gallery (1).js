@@ -1,5 +1,3 @@
-/*Name this external file gallery.js*/
-
 function upDate(previewPic){
     document.getElementById("image").style.backgroundImage = "url('" + previewPic.src + "')";
     document.getElementById("image").innerHTML = previewPic.alt;
